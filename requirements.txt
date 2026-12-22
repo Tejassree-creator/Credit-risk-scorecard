@@ -1,8 +1,7 @@
 streamlit
 optbinning
+ortools==9.11.4210
 scikit-learn
-joblib
-matplotlib
-numpy
 pandas
-scipy
+numpy
+joblib
