@@ -1,0 +1,74 @@
+{
+  "features": {
+    "RevolvingUtilizationOfUnsecuredLines": {
+      "min": 0.0,
+      "max": 1.0953084438899974,
+      "median": 0.15355331049999998,
+      "is_int": false,
+      "has_missing": false,
+      "ref_points": 79.49989602100142
+    },
+    "NumberOfTimes90DaysLate": {
+      "min": 0,
+      "max": 3,
+      "median": 0,
+      "is_int": true,
+      "has_missing": false,
+      "ref_points": 74.09095707697072
+    },
+    "NumberOfTime30-59DaysPastDueNotWorse": {
+      "min": 0,
+      "max": 4,
+      "median": 0,
+      "is_int": true,
+      "has_missing": false,
+      "ref_points": 74.03689618633912
+    },
+    "NumberOfTime60-89DaysPastDueNotWorse": {
+      "min": 0,
+      "max": 2,
+      "median": 0,
+      "is_int": true,
+      "has_missing": false,
+      "ref_points": 72.30829424115089
+    },
+    "age": {
+      "min": 24,
+      "max": 87,
+      "median": 52,
+      "is_int": true,
+      "has_missing": false,
+      "ref_points": 71.73462708960646
+    },
+    "MonthlyIncome": {
+      "min": 0,
+      "max": 25000,
+      "median": 5382,
+      "is_int": true,
+      "has_missing": true,
+      "ref_points": 69.45562176566176
+    },
+    "NumberOfOpenCreditLinesAndLoans": {
+      "min": 0,
+      "max": 25,
+      "median": 8,
+      "is_int": true,
+      "has_missing": false,
+      "ref_points": 70.1404039604639
+    },
+    "NumberOfDependents": {
+      "min": 0,
+      "max": 4,
+      "median": 0,
+      "is_int": true,
+      "has_missing": true,
+      "ref_points": 70.38110932802903
+    }
+  },
+  "band_cutoffs": [
+    607,
+    593,
+    565,
+    540
+  ]
+}
