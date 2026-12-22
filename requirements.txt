@@ -1,8 +1,8 @@
-streamlit==1.37.1
-optbinning==1.1.0
-scikit-learn==1.6.1
-joblib==1.6.0
-matplotlib==3.10.0
-numpy==2.4.6
-pandas==2.2.3
-scipy==1.16.3
+streamlit
+optbinning
+scikit-learn
+joblib
+matplotlib
+numpy
+pandas
+scipy
